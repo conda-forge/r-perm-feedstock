@@ -3,7 +3,7 @@
 
 package:
   name: r-perm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 561e01793a9032b6a3676a7819fe24175eeb9e96a5314bd78b9c48d46e627be9
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
